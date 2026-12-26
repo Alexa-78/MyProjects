@@ -1,6 +1,0 @@
-<Solution>
-  <Project Path="../../YouthClub Manager/YouthClub Manager.Core/YouthClub_Manager.Core.csproj" />
-  <Project Path="../../YouthClub Manager/YouthClub Manager.Infrastructure/YouthClub_Manager.Infrastructure.csproj" />
-  <Project Path="../../YouthClub Manager/YouthClub Manager.Web/YouthClub_Manager.Web.csproj" />
-  <Project Path="YouthClub_Manager.Application/YouthClub_Manager.Application.csproj" />
-</Solution>
