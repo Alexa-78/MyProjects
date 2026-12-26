@@ -1,13 +1,6 @@
 
 
-/* 
-
-11.Erstes Dashboard erstellen
-Jetzt bekommt unsere Anwendung eine erste Benutzeroberfläche.
-
-hier gehts weiter
-
-*/
+//  15.Was wir als Nächstes entwickeln
 
 
 
@@ -15,6 +8,7 @@ hier gehts weiter
 
 using YouthClub_Manager.Web.Components;
 using YouthClub_Manager.Infrastructure;
+using YouthClub_Manager.Application;
 using MudBlazor.Services;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -23,6 +17,8 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddMudServices();
 
 // Add services to the container.
+
+// Blazor
 builder.Services.AddRazorComponents().AddInteractiveServerComponents();
 
 // Datenbank und Services
@@ -30,6 +26,10 @@ var connectionString =
     builder.Configuration.GetConnectionString("DefaultConnection")
     ?? throw new InvalidOperationException("Databaseconnection was not found in appsettings.json");
 
+// Application Layer
+builder.Services.AddApplication();
+
+// Infrastructure Layer
 builder.Services.AddInfrastructure(connectionString);
 
 var app = builder.Build();
