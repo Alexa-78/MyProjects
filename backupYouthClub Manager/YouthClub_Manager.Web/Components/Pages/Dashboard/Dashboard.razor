@@ -1,0 +1,95 @@
+﻿@page "/dashboard"
+
+<PageTitle>Dashboard</PageTitle>
+
+<MudContainer MaxWidth="MaxWidth.ExtraLarge" Class="mt-6">
+
+    <MudText Typo="Typo.h4" GutterBottom="true">
+        Jugendfußball Vereinsmanager
+    </MudText>
+
+    <MudText Typo="Typo.body1" Class="mb-6">
+        Willkommen in der Vereinsverwaltung.
+    </MudText>
+
+    <MudGrid Spacing="3">
+
+        <MudItem xs="12" sm="6" md="3">
+            <MudCard Elevation="2">
+                <MudCardContent>
+                    <MudText Typo="Typo.subtitle2">
+                        Spieler
+                    </MudText>
+
+                    <MudText Typo="Typo.h3">
+                        0
+                    </MudText>
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+
+        <MudItem xs="12" sm="6" md="3">
+            <MudCard Elevation="2">
+                <MudCardContent>
+                    <MudText Typo="Typo.subtitle2">
+                        Mannschaften
+                    </MudText>
+
+                    <MudText Typo="Typo.h3">
+                        0
+                    </MudText>
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+
+        <MudItem xs="12" sm="6" md="3">
+            <MudCard Elevation="2">
+                <MudCardContent>
+                    <MudText Typo="Typo.subtitle2">
+                        Trainer
+                    </MudText>
+
+                    <MudText Typo="Typo.h3">
+                        0
+                    </MudText>
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+
+        <MudItem xs="12" sm="6" md="3">
+            <MudCard Elevation="2">
+                <MudCardContent>
+                    <MudText Typo="Typo.subtitle2">
+                        Spiele
+                    </MudText>
+
+                    <MudText Typo="Typo.h3">
+                        0
+                    </MudText>
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+
+    </MudGrid>
+
+    <MudPaper Class="pa-4 mt-6" Elevation="2">
+
+        <MudText Typo="Typo.h6">
+            Vereinsverwaltung
+        </MudText>
+
+        <MudText Typo="Typo.body2" Class="mt-2">
+            Hier entsteht die zentrale Verwaltung
+            unseres Fußballvereins.
+        </MudText>
+
+        <MudButton Variant="Variant.Filled"
+                   Color="Color.Primary"
+                   Href="/verein"
+                   Class="mt-4">
+            Verein verwalten
+        </MudButton>
+
+    </MudPaper>
+
+</MudContainer>

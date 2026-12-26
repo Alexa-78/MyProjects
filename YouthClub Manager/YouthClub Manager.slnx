@@ -1,6 +1,6 @@
 <Solution>
-  <Project Path="YouthClub Manager.Application/YouthClub Manager.Application.csproj" Id="18cde2f6-4fa2-447d-a03b-b093ba4702e4" />
-  <Project Path="YouthClub Manager.Core/YouthClub Manager.Core.csproj" Id="f9d01abb-f814-4780-83ea-0fac293b0b98" />
-  <Project Path="YouthClub Manager.Infrastructure/YouthClub Manager.Infrastructure.csproj" Id="a1854a9c-def2-48c7-9c59-19105242e3c5" />
-  <Project Path="YouthClub Manager.Web/YouthClub Manager.Web.csproj" />
+  <Project Path="YouthClub_Manager.Application/YouthClub_Manager.Application.csproj" />
+  <Project Path="YouthClub_Manager.Core/YouthClub_Manager.Core.csproj" />
+  <Project Path="YouthClub_Manager.Infrastructure/YouthClub_Manager.Infrastructure.csproj" />
+  <Project Path="YouthClub_Manager.Web/YouthClub_Manager.Web.csproj" />
 </Solution>
